@@ -6,9 +6,9 @@
 
 ## Run the default network
 
+Go into the project root directory and run:
 ```
-docker build -t ml-framework .
-docker run ml-framework
+make compile
 ```
 
 You're done!
