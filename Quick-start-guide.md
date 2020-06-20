@@ -4,11 +4,23 @@
 
 `git clone https://github.com/gokadin/ml-framework`
 
+## Prerequisites
+- NVIDIA drivers
+- CUDA library
+- make
+- Go
+
 ## Run the default network
 
 Go into the project root directory and run:
 ```
 make compile
+```
+This will generate the necessary CUDA libraries. Currently, there is no option to run on CPU only. 
+Then, run the main file as normal:
+```
+go get -t ./...
+go run main.go
 ```
 
 You're done!
